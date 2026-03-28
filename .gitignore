@@ -1,0 +1,24 @@
+# Sensitive configuration - NEVER commit these
+config/config.php
+
+# Environment files
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Node (if ever added)
+node_modules/
+npm-debug.log*
